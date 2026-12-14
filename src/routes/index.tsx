@@ -45,11 +45,11 @@ export const Route = createFileRoute("/")({
 });
 
 const WHATSAPP_DEMO =
-  "https://wa.me/573000000000?text=Hola%2C%20quiero%20agendar%20una%20Demo%20de%20CEREBIIA%20OPEREX";
+  "https://wa.me/573209576723?text=Hola%2C%20quiero%20agendar%20una%20Demo%20de%20CEREBIIA%20OPEREX";
 const WHATSAPP_SPECIALIST =
-  "https://wa.me/573000000000?text=Hola%2C%20quiero%20hablar%20con%20un%20Especialista%20de%20CEREBIIA%20OPEREX";
+  "https://wa.me/573209576723?text=Hola%2C%20quiero%20hablar%20con%20un%20Especialista%20de%20CEREBIIA%20OPEREX";
 const WHATSAPP_WHITELABEL =
-  "https://wa.me/573000000000?text=Hola%2C%20me%20interesa%20el%20modelo%20Marca%20Blanca%20%2F%20Servidor%20Dedicado%20de%20CEREBIIA%20OPEREX";
+  "https://wa.me/573209576723?text=Hola%2C%20me%20interesa%20el%20modelo%20Marca%20Blanca%20%2F%20Servidor%20Dedicado%20de%20CEREBIIA%20OPEREX";
 
 const btnPrimaryBrand =
   "inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-brand-dark hover:-translate-y-0.5";
@@ -656,12 +656,12 @@ function BentoCapabilitiesSection() {
                 <QrCode className="h-5 w-5" />
               </div>
               <h3 className="mt-5 text-2xl font-bold text-slate-900">
-                Rutas de Producción Flexibles y Escaneo QR / Código de Barras
+                Rutas Flexibles, Escaneo QR Offline (PWA) y Trazabilidad de Lotes
               </h3>
               <p className="mt-2 max-w-2xl text-base leading-relaxed text-slate-600">
-                Define las estaciones por las que viaja cualquier material. Con un simple escaneo
-                desde una tablet o celular económico, sabes en qué paso va cada lote sin llenar
-                formularios en papel.
+                Define las estaciones por las que viaja cualquier orden. Con un escaneo desde tablet
+                o celular (incluso sin Wi-Fi gracias a la cola offline PWA), registra avances,
+                lote de materia prima, vencimiento y liberación QA sin formularios en papel.
               </p>
             </div>
 
@@ -811,12 +811,12 @@ function BentoCapabilitiesSection() {
                 <Scale className="h-5 w-5" />
               </div>
               <h3 className="mt-5 text-2xl font-bold text-slate-900">
-                Balance de Materiales y Reducción de Desperdicio
+                OEE en Tiempo Real, Paros de Estación y Control de Mermas
               </h3>
               <p className="mt-2 max-w-2xl text-base leading-relaxed text-slate-600">
-                Compara automáticamente el consumo teórico de tu ficha técnica contra el consumo
-                real en planta. Detecta a tiempo fugas de inventario, sobrecostos de materia prima y
-                mermas por estación.
+                Mide disponibilidad, calidad y OEE real por turno. Registra paros de máquina, detecta
+                estaciones saturadas y recibe alertas automáticas cuando una orden supera tu umbral
+                crítico de merma o tiempo muerto.
               </p>
             </div>
 
